@@ -10,13 +10,16 @@ The PCB layout was developed using the **Espressif ESP32-S3-DevKitM-1 reference 
 
 ## PCB Preview
 
-### Top Layer
-
-![ESP32-S3 Top Layer](Images/ESP32_S3_Top_Layer.png)
-
-### Bottom Layer
-
-![ESP32-S3 Bottom Layer](Images/ESP32_S3_Bottom_Layer.png)
+<table>
+  <tr>
+    <td align="center"><strong>Top Layer</strong></td>
+    <td align="center"><strong>Bottom Layer</strong></td>
+  </tr>
+  <tr>
+    <td><img src="Images/ESP32_S3_Top_Layer.png" alt="ESP32-S3 Top Layer" width="400"></td>
+    <td><img src="Images/ESP32_S3_Bottom_Layer.png" alt="ESP32-S3 Bottom Layer" width="400"></td>
+  </tr>
+</table>
 
 ### Schematic
 
